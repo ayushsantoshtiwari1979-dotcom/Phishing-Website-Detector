@@ -1,0 +1,318 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    background:#08111F;
+
+    color:white;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+/* Navbar */
+
+nav{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 80px;
+
+    background:#111C2E;
+
+    box-shadow:0px 3px 10px rgba(0,0,0,.3);
+
+}
+
+nav h2{
+
+    color:#00D9FF;
+
+}
+
+nav ul{
+
+    display:flex;
+
+    list-style:none;
+
+}
+
+nav ul li{
+
+    margin-left:30px;
+
+    cursor:pointer;
+
+}
+
+nav ul li:hover{
+
+    color:#00D9FF;
+
+}
+
+/* Hero */
+
+.hero{
+
+    text-align:center;
+
+    margin-top:80px;
+
+}
+
+.hero h1{
+
+    font-size:52px;
+
+    color:#00D9FF;
+
+}
+
+.hero p{
+
+    margin-top:20px;
+
+    font-size:20px;
+
+    color:#C6D1DD;
+
+}
+
+.hero button{
+
+    margin-top:35px;
+
+    padding:15px 35px;
+
+    border:none;
+
+    background:#00D9FF;
+
+    color:#000;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+}
+
+.hero button:hover{
+
+    background:#00b5d6;
+
+}
+
+/* Cards */
+
+.cards{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:35px;
+
+    margin-top:80px;
+
+}
+
+.card{
+
+    width:320px;
+
+    background:#111C2E;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+    transition:.4s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.card h2{
+
+    color:#00D9FF;
+
+    margin-bottom:20px;
+
+}
+
+.card p{
+
+    color:#C6D1DD;
+
+    line-height:28px;
+
+}
+
+
+/* Upload Section */
+
+.upload-section{
+
+    display:flex;
+
+    justify-content:center;
+
+    margin-top:70px;
+
+    margin-bottom:80px;
+
+}
+
+.upload-box{
+
+    width:500px;
+
+    background:#111C2E;
+
+    padding:35px;
+
+    border-radius:15px;
+
+    box-shadow:0px 0px 15px rgba(0,217,255,.15);
+
+}
+
+.upload-box h2{
+
+    text-align:center;
+
+    color:#00D9FF;
+
+    margin-bottom:25px;
+
+}
+
+.upload-box input{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-bottom:20px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#1B2A41;
+
+    color:white;
+
+}
+
+.buttons{
+
+    display:flex;
+
+    justify-content:space-between;
+
+}
+
+.encrypt-btn{
+
+    width:48%;
+
+    padding:15px;
+
+    background:#00D9FF;
+
+    color:black;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+}
+
+.decrypt-btn{
+
+    width:48%;
+
+    padding:15px;
+
+    background:#10B981;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+}
+
+.encrypt-btn:hover{
+
+    background:#00B7D4;
+
+}
+
+.decrypt-btn:hover{
+
+    background:#059669;
+
+}
+
+.success-box{
+
+    width:500px;
+
+    margin:120px auto;
+
+    background:#111C2E;
+
+    padding:40px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+    box-shadow:0px 0px 20px rgba(0,217,255,.2);
+
+}
+
+.success-box h1{
+
+    color:#00D9FF;
+
+    margin-bottom:20px;
+
+}
+
+.success-box h3{
+
+    color:#FFFFFF;
+
+}

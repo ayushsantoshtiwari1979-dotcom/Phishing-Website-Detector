@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Secure File Encryptor</title>
+
+    <link rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav>
+
+        <h2>🔒 Secure File Encryptor</h2>
+
+        <ul>
+
+            <li>Home</li>
+            <li>Encrypt</li>
+            <li>Decrypt</li>
+            <li>About</li>
+
+        </ul>
+
+    </nav>
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+
+        <h1>Protect Your Files with AES-256 Encryption</h1>
+
+        <p>
+
+            A Secure File Encryption and Decryption Tool
+            developed using Python & Flask.
+
+        </p>
+
+        <button>Get Started</button>
+
+    </section>
+
+   <!-- Upload Section -->
+
+<section class="upload-section">
+
+    <div class="upload-box">
+
+        <h2>📂 Upload File</h2>
+
+        <form action="/upload" method="POST" enctype="multipart/form-data">
+
+            <input
+               type="file"
+               name="file"
+               required>
+
+           <input
+               type="password"
+               name="password"
+               placeholder="Enter Password"
+               required>
+
+            <div class="buttons">
+
+                <button type="submit" class="encrypt-btn">
+
+                    🔒 Encrypt
+
+                </button>
+
+                <button type="button" class="decrypt-btn">
+
+                    🔓 Decrypt
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</section>
+
+</body>
+
+</html>
